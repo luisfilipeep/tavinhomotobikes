@@ -1,0 +1,10 @@
+{
+  "name": "tavinho-motobikes",
+  "private": true,
+  "type": "module",
+  "description": "Site da Tavinho Motobikes, oficina de motos e bicicletas em Porto Alegre.",
+  "scripts": {
+    "build": "node scripts/check.mjs && node scripts/export-public.mjs",
+    "start": "python3 -m http.server 4173 --bind 127.0.0.1"
+  }
+}

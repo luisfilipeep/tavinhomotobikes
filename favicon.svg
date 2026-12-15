@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <rect width="32" height="32" fill="#ffd100"/>
+  <rect y="28" width="32" height="4" fill="#121212"/>
+  <text x="16" y="21" text-anchor="middle" font-family="Arial Black, Arial, sans-serif" font-size="13" fill="#8e1218">TM</text>
+</svg>
