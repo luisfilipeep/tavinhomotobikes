@@ -8,7 +8,7 @@ function iniciarWhatsapp() {
   if (!numero) return;
   const texto = encodeURIComponent(
     globalThis.WHATSAPP_MENSAGEM ||
-      "Olá! Vim pelo site da Tavinho Motobikes e gostaria de falar com a oficina.",
+      "Olá! Vim pelo site e gostaria de um orçamento.",
   );
   const href = `https://wa.me/${numero}?text=${texto}`;
   for (const el of $$("[data-whatsapp]")) {

@@ -12,7 +12,7 @@ O texto aparece no hero, na avaliação, no contato e no rodapé. O `openingHour
 
 ## WhatsApp
 
-Não há número. O botão principal é a ligação para (51) 3397-0177. Para mostrar o WhatsApp depois, descomente `WHATSAPP_NUMERO` em `js/config.js`.
+O número fica só em `js/config.js` (`WHATSAPP_NUMERO`). Hoje é o fixo (51) 3397-0177. Os botões de WhatsApp do site usam esse valor. Ligar fica só no contato e no rodapé.
 
 ## Pré-visualização
 

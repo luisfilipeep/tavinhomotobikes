@@ -38,13 +38,9 @@ exigir(contar("Segunda a Sexta, das 09h às 19h") >= 3, "horário de semana pouc
 exigir(contar("Sábado, das 09h às 14h") >= 3, "horário de sábado pouco repetido");
 exigir(contar("Domingo: fechado") >= 3, "domingo fechado pouco repetido");
 exigir(!/consulte por telefone/i.test(html), "placeholder de horário ainda está na página");
-exigir(!/wa\.me\/55\d/.test(html), "link de WhatsApp com número no HTML");
-
-for (const linha of config.split("\n")) {
-  const codigo = linha.replace(/\/\/.*$/, "").trim();
-  exigir(!/WHATSAPP_NUMERO\s*=/.test(codigo), "número de WhatsApp não pode estar ativo");
-}
-exigir(config.includes("WHATSAPP_NUMERO"), "falta o placeholder comentado do WhatsApp");
+exigir(!/wa\.me\/55\d/.test(html), "número de WhatsApp não pode estar no HTML");
+exigir(/WHATSAPP_NUMERO\s*=\s*"555133970177"/.test(config), "número de WhatsApp em config.js");
+exigir(config.includes("Olá! Vim pelo site e gostaria de um orçamento."), "mensagem de WhatsApp");
 
 for (let i = 1; i <= 15; i += 1) {
   const nome = String(i).padStart(2, "0");
