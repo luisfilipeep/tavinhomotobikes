@@ -117,11 +117,10 @@ em { font-family: "Instrument Serif", Georgia, serif; font-style: italic; font-w
 .btn.solid { background: var(--yellow); color: var(--ink); border-color: var(--yellow); }
 .btn.solid:hover { background: var(--ink); color: var(--yellow); }
 .wa {
-  --wa: #25D366;
   gap: 8px;
-  background: var(--wa);
+  background: var(--yellow);
   color: var(--ink);
-  border-color: var(--wa);
+  border-color: var(--yellow);
 }
 .wa::before {
   content: "";
@@ -133,9 +132,11 @@ em { font-family: "Instrument Serif", Georgia, serif; font-style: italic; font-w
   mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='black' d='M20.5 3.5A11.8 11.8 0 0 0 12.1 0C5.5 0 .2 5.3.2 11.8c0 2.1.5 4.1 1.6 5.9L0 24l6.4-1.7a11.9 11.9 0 0 0 5.7 1.4h0c6.5 0 11.8-5.3 11.8-11.8 0-3.2-1.2-6.1-3.4-8.4zM12.1 21.8h0a9.9 9.9 0 0 1-5-1.4l-.4-.2-3.8 1 1-3.7-.2-.4a9.8 9.8 0 0 1-1.5-5.2c0-5.4 4.4-9.9 9.9-9.9 2.6 0 5.1 1 7 2.9a9.8 9.8 0 0 1 2.9 7c0 5.4-4.4 9.9-9.9 9.9zm5.4-7.4c-.3-.1-1.8-.9-2-.9-.3-.1-.5-.1-.7.2-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.7-1.6-2-.2-.3 0-.5.1-.6.1-.1.3-.3.4-.5.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5-.1-.1-.7-1.6-.9-2.2-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.2.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.3-.7.3-1.3.2-1.4-.1-.1-.3-.2-.6-.3z'/%3E%3C/svg%3E") center / contain no-repeat;
 }
 .btn.wa,
-.btn.solid.wa { background: var(--wa); color: var(--ink); border-color: var(--wa); }
+.btn.solid.wa { background: var(--yellow); color: var(--ink); border-color: var(--yellow); }
 .btn.wa:hover,
-.btn.solid.wa:hover { background: var(--ink); color: var(--wa); border-color: var(--wa); }
+.btn.solid.wa:hover { background: var(--ink); color: var(--yellow); border-color: var(--yellow); }
+.btn.solid.main.wa { background: #25D366; color: var(--ink); border-color: #25D366; }
+.btn.solid.main.wa:hover { background: var(--ink); color: #25D366; border-color: #25D366; }
 .btn:active { transform: translateY(1px); }
 .btn[hidden] { display: none; }
 
@@ -172,8 +173,8 @@ em { font-family: "Instrument Serif", Georgia, serif; font-style: italic; font-w
 .nav { display: none; }
 .top .btn { min-height: 44px; padding: 6px 14px; font-size: 19px; border-color: var(--yellow); background: var(--yellow); color: var(--ink); }
 .top .btn:hover { background: transparent; color: var(--yellow); }
-.top .btn.wa { border-color: #25D366; background: #25D366; color: var(--ink); }
-.top .btn.wa:hover { background: transparent; color: #25D366; border-color: #25D366; }
+.top .btn.wa { border-color: var(--yellow); background: var(--yellow); color: var(--ink); }
+.top .btn.wa:hover { background: transparent; color: var(--yellow); border-color: var(--yellow); }
 
 .hero-photo { margin: 0; background: var(--silver); overflow: hidden; }
 .hero-photo img { width: 100%; height: auto; aspect-ratio: 3/4; object-fit: cover; object-position: center top; }
@@ -249,9 +250,7 @@ em { font-family: "Instrument Serif", Georgia, serif; font-style: italic; font-w
   transition: background-color 0.25s var(--ease), color 0.25s var(--ease), padding 0.25s var(--ease);
 }
 .sign small {
-  display: flex;
-  align-items: center;
-  gap: 6px;
+  display: block;
   font-family: "Source Sans 3", sans-serif;
   font-weight: 600;
   font-size: 16px;
@@ -259,15 +258,6 @@ em { font-family: "Instrument Serif", Georgia, serif; font-style: italic; font-w
   letter-spacing: 0;
   color: var(--mid);
   margin-bottom: 2px;
-}
-.sign small::before {
-  content: "";
-  width: 16px;
-  height: 16px;
-  flex: none;
-  background: #25D366;
-  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='black' d='M20.5 3.5A11.8 11.8 0 0 0 12.1 0C5.5 0 .2 5.3.2 11.8c0 2.1.5 4.1 1.6 5.9L0 24l6.4-1.7a11.9 11.9 0 0 0 5.7 1.4h0c6.5 0 11.8-5.3 11.8-11.8 0-3.2-1.2-6.1-3.4-8.4zM12.1 21.8h0a9.9 9.9 0 0 1-5-1.4l-.4-.2-3.8 1 1-3.7-.2-.4a9.8 9.8 0 0 1-1.5-5.2c0-5.4 4.4-9.9 9.9-9.9 2.6 0 5.1 1 7 2.9a9.8 9.8 0 0 1 2.9 7c0 5.4-4.4 9.9-9.9 9.9zm5.4-7.4c-.3-.1-1.8-.9-2-.9-.3-.1-.5-.1-.7.2-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.7-1.6-2-.2-.3 0-.5.1-.6.1-.1.3-.3.4-.5.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5-.1-.1-.7-1.6-.9-2.2-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.2.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.3-.7.3-1.3.2-1.4-.1-.1-.3-.2-.6-.3z'/%3E%3C/svg%3E") center / contain no-repeat;
-  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='black' d='M20.5 3.5A11.8 11.8 0 0 0 12.1 0C5.5 0 .2 5.3.2 11.8c0 2.1.5 4.1 1.6 5.9L0 24l6.4-1.7a11.9 11.9 0 0 0 5.7 1.4h0c6.5 0 11.8-5.3 11.8-11.8 0-3.2-1.2-6.1-3.4-8.4zM12.1 21.8h0a9.9 9.9 0 0 1-5-1.4l-.4-.2-3.8 1 1-3.7-.2-.4a9.8 9.8 0 0 1-1.5-5.2c0-5.4 4.4-9.9 9.9-9.9 2.6 0 5.1 1 7 2.9a9.8 9.8 0 0 1 2.9 7c0 5.4-4.4 9.9-9.9 9.9zm5.4-7.4c-.3-.1-1.8-.9-2-.9-.3-.1-.5-.1-.7.2-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.7-1.6-2-.2-.3 0-.5.1-.6.1-.1.3-.3.4-.5.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5-.1-.1-.7-1.6-.9-2.2-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.2.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.3-.7.3-1.3.2-1.4-.1-.1-.3-.2-.6-.3z'/%3E%3C/svg%3E") center / contain no-repeat;
 }
 .sign:hover { background: var(--ink); color: var(--yellow); padding-left: 12px; }
 .sign:hover small { color: var(--silver); }
@@ -415,7 +405,7 @@ footer .horas li { list-style: none; }
   white-space: nowrap;
 }
 .mbar a + a { border-left: 1px solid var(--mid); }
-.mbar a.wa { background: #25D366; color: var(--ink); gap: 8px; }
+.mbar a.wa { background: var(--yellow); color: var(--ink); gap: 8px; }
 .mbar a[hidden] { display: none; }
 .mbar a:active { opacity: 0.8; }
 @media (max-width: 959px) { :root { --bar-h: 56px; } }
